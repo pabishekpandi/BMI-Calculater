@@ -1,0 +1,129 @@
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSswJ3FiygDc6oZLoUvvv5YvYJ3shwrjPiQl_kUpVfZDQ&s=10");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#mass {
+    font-size: 38px;
+    text-shadow: 2px 2px 5px green;
+    padding-top: 20px;
+
+}
+
+h2 {
+    color: darkgreen;
+    margin-bottom: 15px;
+    font-size: 25px;
+    margin-left: 15px;
+}
+
+#head {
+    height: 250px;
+    width: 750px;
+    /* box-shadow: 0 2px 8px black; */
+    color: rgb(37, 34, 34);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 30px;
+    text-align: justify;
+    text-indent: 40px;
+    margin-left: 20px;
+}
+
+.img {
+    margin-left: 850px;
+    margin-top: -300px;
+    box-shadow: 0 2px 8px black;
+
+}
+
+.table {
+    height: 400px;
+    width: 450px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 0 5px 12px black;
+    margin-top: 110px;
+    margin-right: 700px;
+    background-color: white;
+}
+
+.title {
+    background-color: green;
+    color: white;
+    padding: 6px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 18px;
+    color: green;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: green;
+    color: white;
+    border-radius: 30px;
+    margin-bottom: 5px;
+}
+
+button:hover {
+    background-color: black;
+}
+
+hr {
+    width: 90%;
+    margin: 10px auto 20px;
+    border: 1px solid black;
+}
+
+.table2 {
+    height: 180px;
+    width: 450px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-top: -300px;
+    margin-left: 840px;
+    box-shadow: 0 2px 8px black;
+    background-color: white;
+
+}
+
+.value {
+    margin-left: 60px;
+    font-size: 18px;
+    font-weight: bold;
+    color: green;
+}
+
+#result {
+    font-size: 15px;
+    margin-left: 10px;
+    color: black;
+}
+
+#status {
+    font-size: 15px;
+    margin-left: 10px;
+    color: black;
+}

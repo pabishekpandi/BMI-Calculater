@@ -1,0 +1,71 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="../project/bmi.css">
+    <title>BMI calculator</title>
+</head>
+
+<body>
+
+    <script src="../project/bmi.js"></script>
+    <div class="container"></div>
+    <div>
+        <center>
+            <h1 id="mass">Body Mass Index(BMI)....</h1>
+        </center><br><br><br>
+        <h2> What is BMI calculator?.</h2>
+        <h5>
+            <p id="head"> Body Mass Index (BMI) is a screening tool used to estimate total body fat by comparing a
+                person's weight against their height.
+                It serves as an indirect measure to quickly assess whether an individual is at a healthy weight for
+                their stature.
+                While it does not measure body fat directly, it correlates moderately with direct measures of body fat
+                and serves as
+                an affordable way to track population health trends and identify potential weight-related risk
+                categories.</p>
+        </h5>
+    </div>
+    <div class="img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxtXL3BfWo1DnQu6EyrYVlsIlvoqsgASCVKMe7glul_g&s=10"
+            alt="img" height="400px" width="600px"></center>
+    </div>
+    <div></div>
+    <center>
+        <div class="table">
+            <div class="title">
+                <h1>BMI calculator</h1>
+            </div>
+            <hr><br>
+            <label>Age Group:</label>
+            <select id="agediffer">
+                <option value="teen">Age(2-19)</option>
+                <option value="adult">Age(20 Above)</option>
+            </select><br><br>
+            <label>Gender:</label>
+            <input type="radio" id="male" name="Gender">
+            <label>male</label>
+            <input type="radio" id="Female" name="Gender">
+            <label>Female</label><br><br>
+            <label>Height:</label>
+            <input type="text" id="height" placeholder="Enter your height"><br><br>
+            <label>Weight:</label>
+            <input type="text" id="width" placeholder="Enter your Weight"><br><br><br>
+            <button type="button" onclick="bmicheck()">submit</button>
+        </div>
+    </center>
+    <div class="table2">
+        <div>
+            <h2>Result:</h2>
+        </div>
+        <hr>
+        <div class="value">
+            <p> Result:<span id="result"></span></p>
+            <p>Status:<span id="status"></span></p>
+
+        </div>
+    </div>
+    </div><br><br>
+    </div>
+</body>
+
+</html>
